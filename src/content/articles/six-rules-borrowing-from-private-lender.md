@@ -2,7 +2,7 @@
 title: 我借100萬一定會拿到100萬嗎？與金主借款潛藏的6個遊戲規則
 description: 金主願意將款項借你，讓你放手一搏，那你就必須要遵守金主的遊戲規則。這遊戲規則包含以下六項
 date: 2026-04-23
-cover: /covers/chatgpt-image-2026-4-24-06_25_53.png
+cover: /covers/chatgpt-image-2026-4-24-02_52_53.png
 category: jiedaigenyi
 categoryLabel: 借貸爭議
 draft: false
