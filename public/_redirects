@@ -1,1 +1,8 @@
+/bsite/ / 301!
+/bsite/articles/ /articles/ 301!
+/bsite/articles/* /articles/:splat 301!
+/bsite/calculator/ /calculator-internal-v2/ 301!
+/bsite/* / 301!
+/services/* /#services 301!
+/calculator/ /calculator-internal-v2/ 301!
 /calculator-internal-v2 /calculator-internal-v2/index.html 200!

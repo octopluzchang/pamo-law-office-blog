@@ -39,6 +39,7 @@ const gaId = import.meta.env.PUBLIC_GA_ID;
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
     <title>{title}</title>
     <meta name="description" content={description} />
 
