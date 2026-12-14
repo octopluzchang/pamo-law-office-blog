@@ -8,7 +8,7 @@ description: |-
   只要案件進入刑事程序，
   檢察官或法院就可能限制你離境，確保你能配合後續調查或程序。
 date: 2026-04-27
-cover: https://www.pamolaw.com/wp-content/uploads/2026/05/ChatGPT-Image-2026年5月6日-下午05_48_11.png
+cover: /covers/chatgpt-image-2026-5-6-05_48_11.png
 category: chehuo
 categoryLabel: 車禍
 draft: false
